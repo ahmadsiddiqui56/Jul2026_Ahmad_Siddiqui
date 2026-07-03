@@ -1,1 +1,6 @@
-hello ahmad i am good how are you
+Basic knowlege of devops 
+like 
+Linux
+git/github
+how to push git
+
