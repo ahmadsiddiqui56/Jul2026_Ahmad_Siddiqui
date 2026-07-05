@@ -1,0 +1,9 @@
+Today i learn about some more important linux command like
+chmod 
+chown
+chgrp
+umask
+cron
+
+
+
