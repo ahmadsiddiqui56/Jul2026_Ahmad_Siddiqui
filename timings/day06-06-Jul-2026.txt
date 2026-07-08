@@ -1,6 +1,0 @@
-Today i pratice about git and git hub 
-After that i learn about git work flow then learn about many more commands like git merge,git branch -d,git conflict, git fork ,git ,gitignore,hotfix, difference between merge and rebase 
-then i pratice about english speaking
-
-
-Tomorrow I will Pratice about AWS topic 
