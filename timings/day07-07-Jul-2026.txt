@@ -1,6 +1,0 @@
-Today i learn about aws 
-After that i learn about diffrence between on prime server and cloud server further i learn about three cloud services like iaas,paas,saas.After that I study about ami and golden ami and some topic i coverd today like vpc and difference between public subnet and private subnet then i leran about internet gateway and NAT gateway and the last topic i covered today is IAM.        
-
-
-
-Tomorrow I will Pratice and learn more topic realted AWS  
