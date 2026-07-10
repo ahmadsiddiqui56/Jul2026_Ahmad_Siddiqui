@@ -1,0 +1,10 @@
+Today I learned about several important AWS services
+
+First, I studied AWS Key Management Service (KMS),AWS Systems Manager (SSM),different AWS database services like Amazon RDS,Amazon Aurora,Amazon DynamoDB,Amazon Redshift
+
+I also learned about AWS DMS,AWS Batch,AWS Snowball
+
+Finally,I learned about AWS CodePipeline,CodeBuild,and CodeDeploy, which automate building, testing, and deploying applications. I also learned about AWS X-Ray, which helps monitor applications and identify performance issues.
+
+
+Tomarrow i will learn more topic related aws
