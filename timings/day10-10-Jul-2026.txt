@@ -1,6 +1,0 @@
-Topics Covered Today:
-Docker, VM vs Container, RUN vs CMD, Dockerfile, Docker Build Process, docker ps, docker ps -a, Docker Network (Bridge), Docker Swarm vs Kubernetes, Docker Engine, Docker Compose, Docker Registry (Docker Hub).
-
-
-Tomarrow I will learn about kubernetes
-
