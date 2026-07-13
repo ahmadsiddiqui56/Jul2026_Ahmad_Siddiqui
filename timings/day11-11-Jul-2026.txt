@@ -1,0 +1,29 @@
+Today I learned about Kubernetes. It is an open-source tool that is used to manage Docker containers automatically. It helps us deploy, run, and scale applications easily.
+
+Then I learned about Kubernetes Architecture. It has two main parts:
+
+1. Control Plane (Master Node) – It controls the whole Kubernetes cluster.
+
+API Server – Receives all requests.
+etcd – Stores all cluster data.
+Scheduler – Decides where a pod should run.
+Controller Manager – Makes sure everything is working correctly.
+Cloud Controller Manager – Manages cloud resources like Load Balancer.
+
+2. Worker Node – It runs our application.
+
+Kubelet – Checks that containers are running properly.
+Kube Proxy – Handles network communication.
+Container Runtime – Runs the containers.
+Pods – The smallest unit in Kubernetes where containers run.
+
+After that, I learned about Service Types in Kubernetes:
+
+ClusterIP 
+NodePort 
+LoadBalancer 
+ExternalName 
+Headless Service 
+
+
+Tomarrow I will revise linux,git,github,aws,docker
