@@ -1,4 +1,0 @@
-Today's session was mainly focused on revision of previous topics. Covered HTTP vs HTTPS, domain structure & IP addresses, Jenkins vs GitHub Actions, Declarative vs Scripted Pipelines, Linux stdin/stdout/stderr (0/1/2), exit codes, sed, awk, find commands, Git rebase vs merge, removing secrets from Git history, Golden Image vs AMI, IAM users/groups/roles, and NAT Gateway vs Internet Gateway.
-
-
-Tomorrow I will learn more Topics

@@ -1,0 +1,15 @@
+Today I learned about different deployment strategies in Kubernetes.
+
+Rolling Update – Updates the application one by one without stopping it.
+Recreate Deployment – Stops the old version first, then starts the new version.
+Blue-Green Deployment – Keeps two versions ready and switches users to the new version after testing.
+Canary Deployment – Releases the new version to a few users first, then to everyone if it works well.
+A/B Testing – Shows different versions to different users to find which one performs better.
+
+I also learn
+Metric Server is a Kubernetes component that collects CPU and Memory usage of Pods and Nodes. It helps monitor resources and supports Auto Scaling (HPA).
+
+A Bastion Host is a secure server used to access private servers  inside a network
+
+
+Tomarrow I will run more topic related kubernetes.
