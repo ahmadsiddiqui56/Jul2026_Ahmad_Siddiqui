@@ -1,0 +1,21 @@
+Today I learned some important Kubernetes concepts.
+
+First, I learned about Jobs and CronJobs. A Job runs a task only once, while a CronJob runs a task automatically at a scheduled time.
+
+Then I learned about Ingress, which allows users to access applications from outside the Kubernetes cluster.
+
+After that, I studied the difference between Nginx Ingress and Istio. Nginx Ingress manages incoming traffic, while Istio provides traffic management, security, and monitoring.
+
+Next, I learned about Affinity. It helps Kubernetes decide where to run a pod.
+
+Node Affinity places a pod on a specific node.
+Pod Affinity places a pod near another pod.
+
+Then I learned about Taints and Tolerations. Taints stop pods from running on certain nodes, while Tolerations allow selected pods to run on those nodes.
+
+Finally, I learned about Probes. They check whether an application is healthy and ready to serve users.
+
+
+Tomarrow I will pratice coding and also qubernetes clusters using terraform and qubectl
+revise notes and prepare for evening class
+
