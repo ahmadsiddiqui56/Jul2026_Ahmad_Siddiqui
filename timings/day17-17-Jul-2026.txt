@@ -1,0 +1,22 @@
+Today I learned about Helm, which is called the package manager for Kubernetes. It helps us install, update, and manage Kubernetes applications easily.
+
+Then I learned the benefits of Helm, how to install Helm, and how to deploy applications using Helm Charts.
+
+After that, I practiced some important Helm commands like:
+
+helm list – Shows installed Helm releases.
+helm repo list – Shows configured repositories.
+helm repo update – Updates repository information.
+helm search repo – Searches charts in repositories.
+helm show values – Displays default values of a chart.
+helm show chart – Shows chart information.
+helm pull – Downloads a Helm chart.
+
+Then I learned about important Helm chart files:
+
+values.yaml – Stores configuration values.
+_helpers.tpl – Contains reusable templates.
+.helmignore – Ignores unnecessary files while creating a chart.
+
+After that, I studied Custom Resource Definition (CRD), which allows us to create our own custom Kubernetes resources.
+
