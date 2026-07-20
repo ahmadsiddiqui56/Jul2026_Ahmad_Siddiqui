@@ -1,0 +1,4 @@
+Today I learned about Terraform and its core concepts, including Infrastructure as Code (IaC), HCL (HashiCorp Configuration Language), the Terraform lifecycle (init, plan, apply, destroy), lifecycle arguments, count vs for_each, Terraform blocks (provider, resource, variable, output, module), modules, Terraform state files, and backend.tf for remote state management using Amazon S3. These topics helped me understand how Terraform automates and manages cloud infrastructure efficiently.
+
+
+Tomarrow i will learn more topic realted this.
