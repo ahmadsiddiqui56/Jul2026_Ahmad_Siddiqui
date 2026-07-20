@@ -1,3 +1,0 @@
-Today i learn about GitOps and ArgoCD. I learned the fundamentals of GitOps, how ArgoCD automates Kubernetes deployments, its architecture, installation and setup on AWS, application deployment, synchronization, self-healing, auto-sync, rollback, and practical hands-on implementation. The session also covered real-world use cases, best practices, and interview-focused concepts for DevOps
-
-tomarrow i will learn more topics related this
