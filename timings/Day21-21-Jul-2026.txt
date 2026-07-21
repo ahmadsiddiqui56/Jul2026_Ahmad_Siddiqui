@@ -1,0 +1,5 @@
+Today i learn more topic related terraform 
+First l learn about difference between terraform vs terragrunt
+After that count vs for_each,terraform state file and many more topic i learn today
+
+Tomorrow I will learn more topic related ansible
