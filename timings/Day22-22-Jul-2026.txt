@@ -1,0 +1,5 @@
+Today I learned Ansible fundamentals, agentless architecture, SSH, linting, Ansible vs Chef vs Puppet, how Ansible works (Control Node, Managed Nodes & Playbooks), Inventory, Ansible workflow, YAML, Modules, Roles, Variables, Facts, Handlers, and Provisioners. The practical explanations made these concepts easy to understand. Looking forward to learning more DevOps tools. Thank you for the excellent session
+
+
+Tomarrow i will learn more topic related this
+
