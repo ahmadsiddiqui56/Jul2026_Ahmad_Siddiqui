@@ -1,0 +1,5 @@
+Today i learned CI/CD concepts, the difference between Continuous Delivery and Continuous Deployment, GitHub Actions, Jenkins, GitLab CI/CD, Smoke Testing, Declarative vs Scripted Pipelines, Agents, Runners, Parallel Execution, and Secrets Management. We also practiced integrating Terraform, Ansible, and Jenkins to understand the complete CI/CD workflow. Learning how to identify and fix pipeline syntax errors was especially useful.
+
+
+Tomarrow i will learn more topic related this
+
