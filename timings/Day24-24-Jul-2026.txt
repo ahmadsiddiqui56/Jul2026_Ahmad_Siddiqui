@@ -1,0 +1,32 @@
+Today I learned about Prometheus, Grafana, Monitoring, Logs, Metrics, Traces, Latency, and Golden Signals.
+
+First, Prometheus is an open-source monitoring and alerting tool. It collects and stores metrics from servers and applications. The default port of Prometheus is 9090.
+
+Next, Grafana is an open-source visualization tool. It shows Prometheus metrics in dashboards and graphs. The default port of Grafana is 3000.
+
+Then we learned about the Monitor Server and Target Server.
+The Monitor Server runs Prometheus and collects metrics, while the Target Server runs the application and exposes metrics to Prometheus.
+
+We also studied Logs, Metrics, and Traces.
+
+Logs tell us what happened, like an error or login event.
+Metrics are numbers like CPU, memory, and disk usage.
+Traces show the complete path of a request from one service to another.
+
+Next, we learned about Latency, which means the response time of an application.
+
+P50 means 50% of requests finish within a certain time.
+P95 means 95% of requests finish within a certain time.
+P99 means 99% of requests finish within a certain time.
+
+Finally, we learned the 4 Golden Signals of monitoring:
+
+Latency – How fast the application responds.
+Traffic – Number of incoming requests.
+Errors – Number of failed requests.
+Saturation – CPU, memory, and disk usage.
+
+These Golden Signals help us monitor the health and performance of an application.
+
+
+Tomarrow i will learn more topics related this
