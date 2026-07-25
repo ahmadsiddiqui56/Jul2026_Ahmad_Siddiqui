@@ -1,0 +1,32 @@
+Today I learned about the ELK Stack.
+
+ELK stands for Elasticsearch, Logstash, and Kibana.
+
+Elasticsearch stores and searches logs.
+Logstash collects logs, processes them, and sends them to Elasticsearch.
+Kibana displays logs using dashboards and graphs.
+
+We also learned the difference between Monitoring and Logging.
+
+Monitoring shows the current health of a server, such as CPU, memory, and disk usage.
+Logging records events and errors, helping us find the cause of problems.
+
+Next, we studied ILM (Index Lifecycle Management). It automatically manages log data from creation to deletion.
+
+The ILM Phases are:
+
+Hot – New and active data.
+Warm – Less frequently used data.
+Cold – Rarely used data.
+Frozen – Archived data.
+Delete – Old data is removed.
+
+Then we learned about Shards. A shard is a small part of an Elasticsearch index. It helps distribute data across multiple servers and improves performance.
+
+There are two types of shards:
+
+Primary Shard (P) – Stores the original data.
+Replica Shard (R) – Stores a copy of the primary shard for backup and high availability.
+
+
+Tomarrow i will learn more topic related this
