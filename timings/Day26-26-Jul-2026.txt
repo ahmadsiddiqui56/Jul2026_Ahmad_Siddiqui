@@ -1,0 +1,4 @@
+Today I learn Kafka and learned its core architecture, including Producers, Consumers, Brokers, Topics, and Partitions. I also understood how Kafka ensures scalability, durability, and fault tolerance in distributed systems. Along with the hands-on concepts, I covered important interview topics like Consumer Lag, Horizontal vs Vertical Scaling, the Raft Algorithm, and the migration from ZooKeeper to KRaft.
+
+
+Tomarrow I will learn more topics related this  
