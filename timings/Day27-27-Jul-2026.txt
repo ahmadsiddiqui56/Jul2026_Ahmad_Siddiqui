@@ -1,0 +1,4 @@
+Today I learned about SSL/TLS and how SSL Certificates secure communication between clients and servers. We covered the difference between a single server and a Kubernetes server, symmetric vs asymmetric encryption, different types of SSL certificates, Wildcard Certificates, Self-Signed Certificates, and many other important concepts. We also completed hands-on practice with generating a CSR, creating Self-Signed SSL Certificates, configuring HTTP to HTTPS redirection, and understanding browser trust
+
+
+Tomarrow i will learn more topic related this
