@@ -1,0 +1,3 @@
+Today i learn about Site Reliability Engineering (SRE). Learned key concepts like SLI, SLO, SLA, Error Budget, Incident Management, Monitoring vs Observability, and the difference between Hard Freeze and Cold Freeze.
+
+Tomarrow i will leran more topics related this
