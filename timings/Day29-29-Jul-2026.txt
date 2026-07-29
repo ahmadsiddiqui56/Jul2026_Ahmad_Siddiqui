@@ -1,0 +1,4 @@
+Today i learn about DevSecOps, Static Application Security Testing (SAST) , Software Composition Analysis (SCA) , Dynamic Application Security Testing (DAST),quality gates in SonarQube,How can you bypass quality gates,CVE 
+
+
+Tomarrow i will learn more topics related this
